@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "930002036371",
+    "project_id": "transcripto-4e7f9",
+    "storage_bucket": "transcripto-4e7f9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:930002036371:android:c346aaba0a4e1264c98f66",
+        "android_client_info": {
+          "package_name": "com.transcripto"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "930002036371-mgg6brrn6n34ab2i3nto82c9djjcgiub.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.transcripto",
+            "certificate_hash": "c42c2ae30f43a93d7047f7fc297551371e459149"
+          }
+        },
+        {
+          "client_id": "930002036371-q8gviu1irmn8imjg7vbqt121mdag9adp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACdz2ork-OPocGfyPES68RQoKoeJmITvs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "930002036371-q8gviu1irmn8imjg7vbqt121mdag9adp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
